@@ -5,17 +5,6 @@ This repository contains two independent data analytics projects organized for p
 1. `phonepe-pulse-analysis` — Python-based analysis of the PhonePe Pulse Excel dataset
 2. `retail-sql-case-study` — SQL-based retail data cleaning and exploratory analysis using CSV datasets
 
-## Suggested Public Repository Name
-
-Recommended name:
-
-- `phonepe-retail-analytics-case-studies`
-
-Other good options:
-
-- `data-analytics-case-studies`
-- `sql-and-python-analytics-case-studies`
-
 ## Repository Structure
 
 ```text
@@ -124,4 +113,3 @@ The script writes generated files to `phonepe-pulse-analysis/outputs/`.
 - The SQL project assumes MySQL-style syntax.
 - The SQL script contains table creation and drop operations, so it should be run in a disposable or project-specific database.
 - The PhonePe script depends on `pandas` and `openpyxl`.
-
